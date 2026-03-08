@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Love Quotes for Alondra 💖</title>
+  <style>
+    body {
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      background: linear-gradient(to right, #ffe6f0, #fff0ff);
+      color: #ff3366;
+      text-align: center;
+      padding: 50px;
+    }
+
+    h1 {
+      font-size: 3em;
+      margin-bottom: 40px;
+    }
+
+    #quote {
+      font-size: 2em;
+      background: rgba(255, 255, 255, 0.8);
+      display: inline-block;
+      padding: 30px;
+      border-radius: 25px;
+      box-shadow: 0 0 20px #ff99cc;
+      max-width: 600px;
+      transition: all 0.5s ease;
+    }
+
+    .heart {
+      color: #ff3366;
+      font-size: 2em;
+      animation: beat 1s infinite;
+      margin-left: 10px;
+    }
+
+    @keyframes beat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.3); }
+    }
+
+    button {
+      margin-top: 30px;
+      font-size: 1.2em;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 15px;
+      background-color: #ff6699;
+      color: white;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #ff3366;
+      transform: scale(1.1);
+    }
+
+    footer {
+      margin-top: 50px;
+      font-size: 1em;
+      color: #ff6699;
+    }
+  </style>
+</head>
+<body>
+  <h1>💖 Love Quotes for Alondra 💖</h1>
+
+  <div id="quote">"You are my favorite person, Alondra ❤️"</div>
+
+  <br>
+  <button onclick="newQuote()">Show Me Another 💖</button>
+
+  <footer>Made with love by HelloXD 💕</footer>
+
+  <script>
+    const quotes = [
+      "You are my everything, Alondra ❤️",
+      "Every day with you is my favorite day 💖",
+      "I love you more than all the stars in the sky ✨",
+      "Being with you makes my heart so happy 💕",
+      "You are my favorite person 💖",
+      "I can’t imagine life without you, Alondra ❤️",
+      "You make me smile even on the hardest days 💕",
+      "I love every little thing about you 💖",
+      "You are my heart, my soul, my everything ❤️",
+      "No one can ever take your place in my heart 💕"
+    ];
+
+    function newQuote() {
+      const randomIndex = Math.floor(Math.random() * quotes.length);
+      const quoteDiv = document.getElementById("quote");
+      quoteDiv.style.opacity = 0;
+      setTimeout(() => {
+        quoteDiv.textContent = quotes[randomIndex];
+        quoteDiv.style.opacity = 1;
+      }, 300);
+    }
+  </script>
+</body>
+</html>
